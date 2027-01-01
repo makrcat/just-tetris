@@ -1,8 +1,31 @@
 ## Tetris :D
 
-I made this a couple years ago
+I made this a couple years ago. Thought i'd put it on here!
 
-thought i'd put it on here!
+```
+ ______________________ 
+｜. . . . . . . . . . ｜   Rows hit: 0
+｜. . . . . . . . . . ｜   Score: 30
+｜. . . . . . . . . . ｜   Level: 0
+｜. . . . . . . . . . ｜
+｜. ▒▒. . . . . . . . ｜
+｜▒▒▒▒. . . . . . . . ｜   -- Next Block --
+｜. ▒▒. . . . . . . . ｜
+｜. . . . . . . . . . ｜   ▒▒▒▒
+｜. . . . . . . . . . ｜   ▒▒▒▒
+｜. . . . . . . . . . ｜
+｜. . . . . . . . . . ｜
+｜. . . . . . . . . . ｜
+｜. . . . . . . . . . ｜
+｜. . . . . . . . . . ｜
+｜. . . . . . . . . . ｜
+｜. . . . . . . . . . ｜
+｜. . . . . . . . . . ｜   [W] - rotate
+｜. ▒▒▒▒. . . . . . . ｜   [A/D] - left/right
+｜▒▒▒▒▒▒. . . . . . ▒▒｜   [S] - soft drop
+｜▒▒. ▒▒▒▒. . . ▒▒▒▒▒▒｜   [.] - hard drop
+ ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾ 
+```
 
 ## How to play:
 
@@ -18,12 +41,8 @@ something of that sort
 
 ## Tips:
 
-You mayyy need to change your system settings so that VSCode (or whatever you're running this on) can access keyboard events!
-
-For MacOS, you might also want to disable the press-and-hold feature for accented characters. 
+You mayyy need to change your system settings so that VSCode (or whatever you're running this on) can access keyboard events. For MacOS, you might also want to disable the press-and-hold feature for accented characters. 
 
 `defaults write -g ApplePressAndHoldEnabled -bool false`
 
 `defaults write -g ApplePressAndHoldEnabled -bool true`
-
-it doesn't make *that* much of a difference though

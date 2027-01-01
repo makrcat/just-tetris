@@ -8,13 +8,13 @@ blocks = [
       ["  ", "  ", "  "],
     ], 
     [
-      ["  ", "  ", "  "],
-      ["▒▒", "▒▒", "▒▒"],
+      ["  ", "▒▒", "  "],
+      ["  ", "▒▒", "▒▒"],
       ["  ", "▒▒", "  "],
     ], 
     [
-      ["  ", "▒▒", "  "],
-      ["  ", "▒▒", "▒▒"],
+      ["  ", "  ", "  "],
+      ["▒▒", "▒▒", "▒▒"],
       ["  ", "▒▒", "  "],
     ], 
     [
@@ -185,7 +185,7 @@ class Block:
         if newformation[i][j] == "▒▒":
           if truey+i > len(boardmatrix) - 1 or truex+j < 0 or truex+j > len(boardmatrix[0]) - 1:
             return False
-          elif boardmatrix[truey+i][truex+j] == "▒▒" and (i, j) not in ogformationcoordinates:
+          elif boardmatrix[truey+i][truex+j] == "▒▒":
             return False
  
     return True

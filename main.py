@@ -86,16 +86,16 @@ def game():
 
     # move left request, move (if available)
     if changexrequestamount < 0 and activeblock.canMoveLeft(board):
-      activeblock.x += changexrequestamount
-      changexrequestamount = 0
+      activeblock.x -= 1
+      changexrequestamount += 1
     # else reset the request
     elif changexrequestamount < 0:
       changexrequestamount = 0
       
     # move right request, move (if available)
     if changexrequestamount > 0 and activeblock.canMoveRight(board):
-      activeblock.x += changexrequestamount
-      changexrequestamount = 0
+      activeblock.x += 1
+      changexrequestamount -= 1
     # else reset the request
     elif changexrequestamount > 0:
       changexrequestamount = 0
@@ -137,9 +137,9 @@ def game():
           rows_hit += 1
           level = rows_hit // 10 #yes
           # fall speed get faster
-          blockfallspeed = round(blockfallspeed*0.95)
+          blockfallspeed = max(1, int(blockfallspeed*0.95))
           # I think this is tetris rules?
-          score += 10 * level
+          score += 10 * (level + 1)
 
       score += 10
 
@@ -153,6 +153,11 @@ def game():
       # generate new block for next time
       nextformationlist = random.choice(blocks)
       nextformation = random.choice(nextformationlist)
+
+      for i in range(len(activeblock.formation)):
+        for j in range(len(activeblock.formation[0])):
+          if activeblock.formation[i][j] == "▒▒" and board[activeblock.y+i][activeblock.x+j] == "▒▒":
+            gameend = True
 
     # if the board is filled,
     for char in board[addedrows - 1]:
